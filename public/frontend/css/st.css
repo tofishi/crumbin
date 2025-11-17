@@ -1,0 +1,188 @@
+@media only screen and (max-width: 460px) {
+  .crumbin_collection--inner .collection-head h3 {
+    font-size: 39px;
+  }
+  .crumbin_collection--inner .collection-head div p {
+    font-size: 14px;
+  }
+  .d-flex.justify-content-between.row {
+    flex-direction: column;
+    text-align: left !important;
+  }
+  .crumbin_collection--inner .collection-head div img {
+    width: 30px;
+    height: 30px;
+  }
+  .crumbin_collection--inner .collection-cards .collection-card img {
+    height: 300px;
+  }
+  .crumbin_know--inner .know-para {
+    margin-top: 78%;
+  }
+  .crumbin_know--inner .know-para p {
+    font-size: 12px;
+  }
+  .crumbin_shop--inner .shop-cards .card-rs img {
+    right: -12px;
+    width: 214px;
+  }
+  .crumbin_trending--inner .collection-head div img {
+    width: 30px;
+    height: 30px;
+  }
+  .crumbin_footer--inner .footer-ls .footer-media {
+    gap: 20px;
+  }
+  .crumbin_footer--inner .footer-ls .footer-para p {
+    font-size: 12px;
+    width: 70%;
+  }
+  .crumbin_footer--inner .footer-rs ul {
+    font-size: 14px;
+  }
+  .crumbin_shop--inner .shop-cards .shop-card {
+    padding: 50px 13px;
+  }
+  .crumbin_footer--inner .footer-ls .footer-logo img {
+    width: 200px;
+    /* height: 133px; */
+    margin-left: -10px;
+  }
+
+  .crumbin_header--inner .navbar-crumbin ul {
+    width: 106%;
+  }
+  .crumbin_trending--inner .collection-cards .collection-card img {
+    height: 300px;
+  }
+}
+@media only screen and (max-width: 420px) {
+
+  .crumbin_know--inner .know-para {
+    margin-top: 82%;
+  }
+ 
+}
+@media only screen and (max-width: 360px) {
+  * {
+    /* outline: 1px solid red; */
+  }
+  .crumbin_footer--inner .footer-ls {
+    width: 335px;
+  }
+   .crumbin_shop--inner .shop-cards .shop-card {
+    padding: 50px 5px;
+  }
+    .crumbin_shop--inner .shop-cards .card-ls p {
+    width: 174px;
+  }
+  .crumbin_shop--inner .shop-cards .card-ls p {
+    font-size: 11px;
+  
+}
+}
+@media only screen and (max-width: 340px) {
+  * {
+    /* outline: 1px solid red; */
+  }
+  .crumbin_footer--inner .footer-ls {
+    width: 328px;
+  }
+  .crumbin_collection--inner .collection-head h3 {
+    font-size: 39px;
+  }
+  .crumbin_collection--inner .collection-head div p {
+    font-size: 14px;
+  }
+  .d-flex.justify-content-between.row {
+    flex-direction: column;
+    text-align: left !important;
+  }
+  .crumbin_collection--inner .collection-head div img {
+    width: 30px;
+    height: 30px;
+  }
+  .crumbin_collection--inner .collection-cards .collection-card img {
+    height: 560px;
+  }
+  .crumbin_know--inner .know-para {
+    margin-top: 109%;
+  }
+  .crumbin_know--inner .know-para p {
+    font-size: 10px;
+  }
+  .crumbin_know--inner .know-para h3 {
+    font-size: 33px;
+  }
+  .crumbin_shop--inner .shop-cards .card-rs img {
+    right: -11px;
+    width: 149px;
+  }
+  .crumbin_trending--inner .collection-head div img {
+    width: 30px;
+    height: 30px;
+  }
+  .crumbin_footer--inner .footer-ls .footer-media {
+    gap: 20px;
+  }
+  .crumbin_footer--inner .footer-ls .footer-para p {
+    font-size: 12px;
+    width: 70%;
+  }
+  .crumbin_footer--inner .footer-rs ul {
+    font-size: 14px;
+  }
+  .crumbin_footer--inner .footer-ls .footer-logo img {
+    width: 200px;
+    /* height: 133px; */
+    margin-left: -10px;
+  }
+
+  .crumbin_shop--inner .shop-cards .card-ls h3 {
+    font-size: 20px;
+  }
+  .crumbin_shop--inner .shop-cards .card-ls p {
+    font-size: 10px;
+  }
+  .crumbin_shop--inner .shop-cards .card-ls div button {
+    font-size: 9px;
+  }
+  .crumbin_shop--inner .shop-cards .shop-card {
+    padding: 50px 15px;
+  }
+  .move-navbar {
+    top: -8px;
+    position: absolute;
+    transform: translateX(-53%) scale(0.5) !important;
+  }
+  .cookie {
+    width: 70px;
+    height: 70px;
+    animation: rotateCookie 2.5s ease forwards;
+  }
+  .text span {
+    font-size: 2rem;
+  }
+  .logo-container {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  .crumbin_header--inner .navbar-last div a {
+    color: black;
+    font-size: 12px;
+  }
+  .crumbin_header--inner .navbar-last {
+    gap: 12px;
+    padding-bottom: 10px;
+  }
+  .crumbin_header--inner .navbar-crumbin ul {
+    top: 45px;
+    width: 109%;
+  }
+  .crumbin_header--wrapper {
+    padding: 15px 0;
+  }
+  .crumbin_header--inner .crumbin-bar i {
+    cursor: pointer;
+    margin-top: 4px;
+  }
+}

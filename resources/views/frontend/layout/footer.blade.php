@@ -23,18 +23,18 @@
 
                     <ul>
                         <p>Contact Us</p>
-                        <a href="#">
+                        <a href="{{ route('home') }}">
                             <li>Home</li>
                         </a>
-                        <a href="#">
+                        <a href="{{ route('shop') }}">
                             <li>Shop</li>
                         </a>
-                        <a href="#">
+                        <a href="{{ route('shop') }}">
                             <li>Product</li>
                         </a>
-                        <a href="#">
+                        <!-- <a href="#">
                             <li>Career</li>
-                        </a>
+                        </a> -->
                     </ul>
                     <ul>
                         <p>Help</p>
@@ -56,8 +56,8 @@
                         <a href="#">
                             <li>Crumbin.com</li>
                         </a>
-                        <a href="#">
-                            <li>+67812309019</li>
+                        <a href="tel:+916263296552">
+                            <li>+91 62632 96552</li>
                         </a>
                         <a href="#">
                             <li>Everyday 7/24</li>

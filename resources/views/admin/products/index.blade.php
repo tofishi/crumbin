@@ -28,8 +28,8 @@
                 <th>#</th>
                 <th>Thumbnail</th>
                 <th>Name</th>
-                <th>Category</th>
-                <th>Subcategory</th>
+                <th>Category/ Sub Cat</th>
+
                 <th>Brand</th>
                 <th>SKU</th>
                 <th>Price (SAR)</th>
@@ -61,10 +61,14 @@
                   </td>
 
                   <!-- Category -->
-                  <td>{{ $product->category->name ?? 'N/A' }}</td>
+                  <td>{{ $product->category->name ?? 'N/A' }}
+                  <br/>
+                  {{ $product->subCategory->name ?? 'N/A' }}
+
+                  </td>
 
                   <!-- Subcategory -->
-                  <td>{{ $product->subCategory->name ?? 'N/A' }}</td>
+                  
 
                   <!-- Brand -->
                   <td>{{ $product->brand ?? '—' }}</td>

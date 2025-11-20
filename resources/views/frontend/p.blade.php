@@ -2,9 +2,13 @@
     <div class="pro-card">
       <div class="pro-img">
 
-      <a href="{{ url('product', $product->slug ?? $product->id) }}">
+ 
+    @if(!empty($product->discount_price))
+          <div class="discount-badge">-{{ round((($product->price - $product->discount_price)/$product->price)*100) }}%</div>
+        @endif
+             <a href="{{ url('product', $product->slug ?? $product->id) }}" >
         <img src="{{ asset('storage/'.$product->thumbnail) }}" alt="Tailored Pants">
-        <span class="badge hot">Hot</span>
+        <!-- <span class="badge hot" >Hot</span> -->
 </a>
       </div>
       <div class="pro-info">
@@ -15,7 +19,7 @@
       </div>
       <div class="pro-actions">
         <button  data-id="{{ $product->id }}" class="add-cart addToCart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
-        <button class="buy-now"><i class="fa-solid fa-bolt"></i> Buy Now</button>
+        <button class="buy-now"><i class="fa-solid fa-bolt"></i> Shop Now</button>
       </div>
     </div>
     <!-- Product 2 -->

@@ -74,7 +74,7 @@ class ShopController extends Controller
 
         $products = $query->paginate(12);
 
-return response()->json([
+return response()->json([ 
     'html'       => view('frontend.partials.products-grid', compact('products'))->render(),
     'total'      => $products->total(),
     'pagination' => $products->links('pagination::bootstrap-4')->render(),

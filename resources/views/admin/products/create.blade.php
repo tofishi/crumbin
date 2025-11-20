@@ -213,7 +213,7 @@
 
             <!-- Thumbnail -->
             <div class="col-md-6">
-              <label class="form-label">Main Thumbnail</label>
+              <label class="form-label">Main Thumbnail (Max Size 2 MB)</label>
               <div class="image-upload" id="thumbnailBox">
                 <i class="fas fa-cloud-upload-alt fa-2x"></i>
                 <p class="small">Click to upload product thumbnail</p>
@@ -224,7 +224,7 @@
 
             <!-- Gallery -->
             <div class="col-md-6">
-              <label class="form-label">Gallery Images (Multiple)</label>
+              <label class="form-label">Gallery Images (Multiple) (Max Size 2 MB)</label>
               <div class="image-upload" id="galleryBox">
                 <i class="fas fa-images fa-2x"></i>
                 <p class="small">Click to upload gallery images</p>

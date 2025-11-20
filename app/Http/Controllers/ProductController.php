@@ -48,7 +48,8 @@ class ProductController extends Controller
         'variants.*.color' => 'nullable|string|max:50',
         'variants.*.stock' => 'nullable|integer|min:0',
         'status' => 'nullable|in:0,1',
-    ]);
+    ]
+);
     // ✅ Step 2: Prepare Data
     $data = $request->only([
         'name', 'sku', 'price', 'discount_price', 'category_id',
@@ -83,7 +84,7 @@ class ProductController extends Controller
         'status' => 200,
         'success' => true,
         'message' => $request->id ? 'Product updated successfully!' : 'Product created successfully!',
-        'redirect' => route('product.index')
+        'redirect' => route('products.index')
     ]);
 }
 

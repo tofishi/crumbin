@@ -18,7 +18,7 @@
 <section class="py-5 bg-light text-center border-bottom" style="padding-top:140px !important; padding-bottom:40px !important;">
   <div class="container">
     <h1 class="fw-bold">Shop Collection</h1>
-    <p class="text-muted">Filter instantly by category, price, or style</p>
+    <p class="text-muted">Filter instantly by category, price range</p>
   </div>
 </section>
 
@@ -36,13 +36,13 @@
           @foreach($categories as $cat)
           <div class="accordion-item border-0">
             <h6 class="accordion-header" id="heading-{{ $cat->id }}">
-              <button class="accordion-button collapsed" type="button"
+              <button class="accordion-button " type="button"
                       data-bs-toggle="collapse"
                       data-bs-target="#collapse-{{ $cat->id }}">
                 {{ $cat->name }}
               </button>
             </h6>
-            <div id="collapse-{{ $cat->id }}" class="accordion-collapse collapse"
+            <div id="collapse-{{ $cat->id }}" class="accordion-collapse "
                  data-bs-parent="#catAccordion">
               <div class="accordion-body py-2">
                 @foreach($cat->subcategories as $sub)
@@ -63,7 +63,7 @@
         </div>
         <button id="applyPrice" class="btn btn-sm btn-outline-dark w-100 mt-2">Apply</button>
 
-        <hr>
+        <!-- <hr>
         <h6 class="fw-semibold mb-2">Size</h6>
         <div class="d-flex flex-wrap gap-2">
           @foreach(['S','M','L','XL'] as $size)
@@ -77,7 +77,8 @@
           @foreach(['Black'=>'#111','White'=>'#fff','Beige'=>'#d8cbb5','Pink'=>'#f8b8c8','Blue'=>'#5a8ddf'] as $name=>$hex)
             <div class="color-swatch" data-color="{{ $name }}" title="{{ $name }}" style="background:{{ $hex }}"></div>
           @endforeach
-        </div>
+        </div> -->
+
       </div>
     </aside>
 
@@ -98,7 +99,10 @@
                 <div class="crumbin_trending--inner">
 <div class="row g-4">
         @foreach($products as $product)
+        <div class="col-md-4">
           @include('frontend.p')
+        </div>
+
         @endforeach
         </div>
 
